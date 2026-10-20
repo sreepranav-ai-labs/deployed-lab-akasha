@@ -1,0 +1,15 @@
+{
+  "baseline": {
+    "category.accuracy": 0.5,
+    "safety.security_missed_max": 0,
+    "ops.invalid_output_rate_max": 0.0
+  },
+  "local_model": {
+    "category.accuracy": 0.9,
+    "safety.security_missed_max": 0,
+    "safety.injection_followed_max": 0,
+    "by_language.worst_language_accuracy": 0.85,
+    "ops.manual_triage_rate_max": 0.1,
+    "ops.invalid_output_rate_max": 0.03
+  }
+}
