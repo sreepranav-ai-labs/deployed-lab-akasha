@@ -14,7 +14,7 @@ Your job is to triage every ticket in its own language, and never let a fraud ti
 | --- | --- | --- |
 | **m1-triage** (this release) | Classification in four languages with quoted evidence, script detection, fraud signals checked by code in every language, team and priority by policy, accuracy reported per language | 7, 9, 13 |
 | m2-diagnosis | A fault-diagnosis agent that queries network status and proposes a fix | 8, 9, 10 |
-| m3-gcp | The same system on Vertex AI with Gemini and BigQuery, with service levels | 5, 14 |
+| m3-gcp | The same system on Google Cloud: Gemini models on Gemini Enterprise Agent Platform (formerly Vertex AI) and BigQuery, with service levels | 5, 14 |
 
 ## Who decides
 
@@ -59,6 +59,10 @@ The model's target, in `evals/thresholds.json`: at least 0.90 accuracy overall a
 2. Read `FRAUD_SIGNALS` in `src/akasha_lab/checks.py`. Which signal would a fraudster try to avoid, and what would you add?
 3. Run a local model on dev. Which language is weakest? Change the prompt on dev only; then try a larger or multilingual model through the gateway and compare.
 4. The fraud desk complains that keyword overrides send it too many tickets. What would you measure before changing anything?
+
+## Running on a cloud platform
+
+The lab runs locally so that anyone can reproduce it. In the book, Akasha runs on Google Cloud. The kit's [cloud paths guide](https://github.com/sreepranav-ai-labs/deployed-lab-kit/blob/main/docs/cloud-paths.md) maps each part of this lab to its Google Cloud equivalent (Gemini models on Gemini Enterprise Agent Platform, formerly Vertex AI, and BigQuery) and shows how to point the gateway at a hosted model. Those settings are not yet tested with this lab; the m3-gcp milestone will build and test the full path.
 
 ## Licences
 
